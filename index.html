@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Blood Donor Finder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Blood Donor Finder</h1>
+  <p>Demo only. Use made-up details.</p>
+
+  <h2>Add a donor</h2>
+  <form id="add">
+    <input name="name" placeholder="Name" required>
+    <select name="group" required></select>
+    <input name="area" placeholder="Area" required>
+    <input name="phone" placeholder="10-digit phone" pattern="[0-9]{10}" required>
+    <button>Save donor</button>
+  </form>
+  <p id="msg" role="status"></p>
+
+  <h2>Find donors</h2>
+  <form id="find">
+    <select name="group" required></select>
+    <input name="area" placeholder="Area" required>
+    <button>Search</button>
+  </form>
+  <div id="results"></div>
+  <p>The blood bank or hospital makes the final eligibility and compatibility checks.</p>
+
+  <script src="script.js"></script>
+</body>
+</html>

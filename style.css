@@ -1,0 +1,35 @@
+body {
+  font: 16px/1.5 system-ui, sans-serif;
+  max-width: 34rem;
+  margin: auto;
+  padding: 1rem;
+  background: #fff;
+  color: #231518;
+}
+
+h1 {
+  color: #9b1026;
+  border-bottom: 6px solid #9b1026;
+}
+
+input, select, button {
+  font: inherit;
+  width: 100%;
+  box-sizing: border-box;
+  padding: .5rem;
+  margin: .25rem 0;
+}
+
+button {
+  background: #9b1026;
+  color: #fff;
+  border: 0;
+  cursor: pointer;
+}
+
+.card {
+  border-left: 4px solid #9b1026;
+  background: #fdf0f2;
+  padding: .5rem 1rem;
+  margin: .5rem 0;
+}
